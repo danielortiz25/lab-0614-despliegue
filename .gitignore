@@ -3,3 +3,4 @@ npm-debug.log
 nginx/certs/*.key
 logs/nginx/*.log
 .DS_Store
+nginx/certs/*.crt
